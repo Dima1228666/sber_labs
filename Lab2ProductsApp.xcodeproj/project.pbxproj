@@ -1,0 +1,432 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA0000010000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000010000000000000001 /* AppDelegate.swift */; };
+		AA0000020000000000000002 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000020000000000000002 /* SceneDelegate.swift */; };
+		AA0000030000000000000003 /* Product.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000030000000000000003 /* Product.swift */; };
+		AA0000040000000000000004 /* StorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000040000000000000004 /* StorageService.swift */; };
+		AA0000050000000000000005 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000050000000000000005 /* NetworkService.swift */; };
+		AA0000060000000000000006 /* AuthViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000060000000000000006 /* AuthViewController.swift */; };
+		AA0000070000000000000007 /* ProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000070000000000000007 /* ProductsViewController.swift */; };
+		AA0000080000000000000008 /* ProductCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000080000000000000008 /* ProductCell.swift */; };
+		AA0000090000000000000009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000090000000000000009 /* Assets.xcassets */; };
+		AA0000110000000000000011 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000110000000000000011 /* Profile.swift */; };
+		AA0000120000000000000012 /* PhoneValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000120000000000000012 /* PhoneValidator.swift */; };
+		AA0000130000000000000013 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000130000000000000013 /* ProfileViewModel.swift */; };
+		AA0000140000000000000014 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000140000000000000014 /* ProfileView.swift */; };
+		AA0000200000000000000020 /* PhoneValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000200000000000000020 /* PhoneValidatorTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		CC0000100000000000000010 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FF0000000000000000000000 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EE0000010000000000000001;
+			remoteInfo = Lab2ProductsApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BB0000000000000000000000 /* Lab2ProductsApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Lab2ProductsApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000010000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BB0000020000000000000002 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		BB0000030000000000000003 /* Product.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Product.swift; sourceTree = "<group>"; };
+		BB0000040000000000000004 /* StorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageService.swift; sourceTree = "<group>"; };
+		BB0000050000000000000005 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		BB0000060000000000000006 /* AuthViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewController.swift; sourceTree = "<group>"; };
+		BB0000070000000000000007 /* ProductsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsViewController.swift; sourceTree = "<group>"; };
+		BB0000080000000000000008 /* ProductCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCell.swift; sourceTree = "<group>"; };
+		BB0000090000000000000009 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BB0000100000000000000010 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB0000110000000000000011 /* Profile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profile.swift; sourceTree = "<group>"; };
+		BB0000120000000000000012 /* PhoneValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneValidator.swift; sourceTree = "<group>"; };
+		BB0000130000000000000013 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		BB0000140000000000000014 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		BB0000190000000000000019 /* Lab2ProductsAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Lab2ProductsAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000200000000000000020 /* PhoneValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneValidatorTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC0000010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000020000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DD0000000000000000000000 = {
+			isa = PBXGroup;
+			children = (
+				DD0000010000000000000001 /* Lab2ProductsApp */,
+				DD0000060000000000000006 /* Lab2ProductsAppTests */,
+				DD0000050000000000000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DD0000010000000000000001 /* Lab2ProductsApp */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000010000000000000001 /* AppDelegate.swift */,
+				BB0000020000000000000002 /* SceneDelegate.swift */,
+				DD0000020000000000000002 /* Models */,
+				DD0000030000000000000003 /* Services */,
+				DD0000040000000000000004 /* Screens */,
+				BB0000090000000000000009 /* Assets.xcassets */,
+				BB0000100000000000000010 /* Info.plist */,
+			);
+			path = Lab2ProductsApp;
+			sourceTree = "<group>";
+		};
+		DD0000020000000000000002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000030000000000000003 /* Product.swift */,
+				BB0000110000000000000011 /* Profile.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DD0000030000000000000003 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000040000000000000004 /* StorageService.swift */,
+				BB0000050000000000000005 /* NetworkService.swift */,
+				BB0000120000000000000012 /* PhoneValidator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DD0000040000000000000004 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000060000000000000006 /* AuthViewController.swift */,
+				BB0000070000000000000007 /* ProductsViewController.swift */,
+				BB0000080000000000000008 /* ProductCell.swift */,
+				BB0000130000000000000013 /* ProfileViewModel.swift */,
+				BB0000140000000000000014 /* ProfileView.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		DD0000050000000000000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000000000000000000000 /* Lab2ProductsApp.app */,
+				BB0000190000000000000019 /* Lab2ProductsAppTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		DD0000060000000000000006 /* Lab2ProductsAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				BB0000200000000000000020 /* PhoneValidatorTests.swift */,
+			);
+			path = Lab2ProductsAppTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE0000010000000000000001 /* Lab2ProductsApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "Lab2ProductsApp" */;
+			buildPhases = (
+				EE0000020000000000000002 /* Sources */,
+				CC0000010000000000000001 /* Frameworks */,
+				EE0000030000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Lab2ProductsApp;
+			productName = Lab2ProductsApp;
+			productReference = BB0000000000000000000000 /* Lab2ProductsApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE0000100000000000000010 /* Lab2ProductsAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF0000030000000000000003 /* Build configuration list for PBXNativeTarget "Lab2ProductsAppTests" */;
+			buildPhases = (
+				EE0000110000000000000011 /* Sources */,
+				CC0000020000000000000002 /* Frameworks */,
+				EE0000120000000000000012 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC0000110000000000000011 /* PBXTargetDependency */,
+			);
+			name = Lab2ProductsAppTests;
+			productName = Lab2ProductsAppTests;
+			productReference = BB0000190000000000000019 /* Lab2ProductsAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FF0000000000000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					EE0000010000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					EE0000100000000000000010 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = EE0000010000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = FF0000010000000000000001 /* Build configuration list for PBXProject "Lab2ProductsApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = ru;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				ru,
+				Base,
+			);
+			mainGroup = DD0000000000000000000000;
+			productRefGroup = DD0000050000000000000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE0000010000000000000001 /* Lab2ProductsApp */,
+				EE0000100000000000000010 /* Lab2ProductsAppTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE0000030000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000090000000000000009 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0000120000000000000012 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE0000020000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000010000000000000001 /* AppDelegate.swift in Sources */,
+				AA0000020000000000000002 /* SceneDelegate.swift in Sources */,
+				AA0000030000000000000003 /* Product.swift in Sources */,
+				AA0000110000000000000011 /* Profile.swift in Sources */,
+				AA0000040000000000000004 /* StorageService.swift in Sources */,
+				AA0000050000000000000005 /* NetworkService.swift in Sources */,
+				AA0000120000000000000012 /* PhoneValidator.swift in Sources */,
+				AA0000060000000000000006 /* AuthViewController.swift in Sources */,
+				AA0000070000000000000007 /* ProductsViewController.swift in Sources */,
+				AA0000080000000000000008 /* ProductCell.swift in Sources */,
+				AA0000130000000000000013 /* ProfileViewModel.swift in Sources */,
+				AA0000140000000000000014 /* ProfileView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE0000110000000000000011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000200000000000000020 /* PhoneValidatorTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CC0000110000000000000011 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE0000010000000000000001 /* Lab2ProductsApp */;
+			targetProxy = CC0000100000000000000010 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		110000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		110000020000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		110000030000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lab2ProductsApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mephi.Lab2ProductsApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		110000040000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Lab2ProductsApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mephi.Lab2ProductsApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		110000050000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mephi.Lab2ProductsAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lab2ProductsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Lab2ProductsApp";
+			};
+			name = Debug;
+		};
+		110000060000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mephi.Lab2ProductsAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Lab2ProductsApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Lab2ProductsApp";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FF0000010000000000000001 /* Build configuration list for PBXProject "Lab2ProductsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000010000000000000001 /* Debug */,
+				110000020000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000020000000000000002 /* Build configuration list for PBXNativeTarget "Lab2ProductsApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000030000000000000003 /* Debug */,
+				110000040000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF0000030000000000000003 /* Build configuration list for PBXNativeTarget "Lab2ProductsAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				110000050000000000000005 /* Debug */,
+				110000060000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FF0000000000000000000000 /* Project object */;
+}
